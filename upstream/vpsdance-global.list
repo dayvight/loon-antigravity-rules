@@ -67,6 +67,7 @@ DOMAIN,anthropic.com.cdn.cloudflare.net
 DOMAIN,browser-intake-us5-datadoghq.com
 DOMAIN,cdn.growthbook.io
 DOMAIN,cdn.usefathom.com
+DOMAIN,http-intake.logs.us5.datadoghq.com
 DOMAIN,servd-anthropic-website.b-cdn.net
 DOMAIN,storage.googleapis.com
 DOMAIN-SUFFIX,ant.dev
@@ -88,6 +89,12 @@ DOMAIN-KEYWORD,datadog
 DOMAIN-KEYWORD,sentry
 DOMAIN-KEYWORD,sift
 
+# AnythingLLM / Core
+DOMAIN-SUFFIX,anythingllm.com
+
+# Artificial Analysis / Core
+DOMAIN-SUFFIX,artificialanalysis.ai
+
 # Augment Code / Core
 DOMAIN-SUFFIX,augmentcode.com
 PROCESS-NAME,Augment
@@ -108,6 +115,7 @@ DOMAIN-SUFFIX,cici.com
 DOMAIN-SUFFIX,ciciai.com
 DOMAIN-SUFFIX,ciciaicdn.com
 DOMAIN-SUFFIX,coze.com
+DOMAIN-SUFFIX,dola.com
 DOMAIN-SUFFIX,lf3-static.bytednsdoc.com
 DOMAIN-SUFFIX,marscode.com
 DOMAIN-SUFFIX,sf16-short-sg.bytedapm.com
@@ -152,11 +160,15 @@ DOMAIN-SUFFIX,comfyregistry.org
 # Command Code / Core
 DOMAIN-SUFFIX,commandcode.ai
 
+# Context7 / Core
+DOMAIN-SUFFIX,context7.com
+
 # Continue / Core
 DOMAIN-SUFFIX,continue.dev
 
 # Copilot / Core
 DOMAIN,copilot-reports.github.com
+DOMAIN,copilot-telemetry.githubusercontent.com
 DOMAIN,location.microsoft.com
 DOMAIN,odc.officeapps.live.com
 DOMAIN,sydney.bing.com
@@ -180,6 +192,7 @@ DOMAIN,assets.msn.com
 DOMAIN,bing-shopping.microsoft-falcon.io
 DOMAIN,challenges.cloudflare.com
 DOMAIN,copilot-proxy.githubusercontent.com
+DOMAIN,copilot-telemetry-service.githubusercontent.com
 DOMAIN,copilot-workspace.githubnext.com
 DOMAIN,copilotprodattachments.blob.core.windows.net
 DOMAIN,default.exp-tas.com
@@ -187,6 +200,9 @@ DOMAIN,edgeservices.bing.com
 DOMAIN,gateway.bingviz.microsoft.net
 DOMAIN,gateway.bingviz.microsoftapp.net
 DOMAIN,origin-tracker.githubusercontent.com
+
+# Copilot / Discovered
+DOMAIN-SUFFIX,copilot-stg.com
 
 # CrewAI / Core
 DOMAIN-SUFFIX,crewai.com
@@ -208,7 +224,11 @@ DOMAIN-SUFFIX,deepinfra.com
 DOMAIN-SUFFIX,descript.com
 
 # Devin / Core
+DOMAIN-SUFFIX,deepwiki.com
 DOMAIN-SUFFIX,devin.ai
+
+# Devin / Discovered
+DOMAIN-SUFFIX,deepwiki.org
 
 # Dia Browser / Core
 DOMAIN-SUFFIX,diabrowser.com
@@ -354,6 +374,7 @@ DOMAIN-SUFFIX,langchain.com
 DOMAIN-SUFFIX,leonardo.ai
 
 # LMArena / Core
+DOMAIN-SUFFIX,arena.ai
 DOMAIN-SUFFIX,lmarena.ai
 
 # LM Studio / Core
@@ -426,6 +447,8 @@ PROCESS-NAME,codex
 
 # OpenAI / Network
 IP-CIDR,199.47.142.0/23,no-resolve
+IP-CIDR,24.199.123.28/32,no-resolve
+IP-CIDR,64.23.132.171/32,no-resolve
 IP-CIDR6,2604:f20::/32,no-resolve
 IP-ASN,401518,no-resolve
 
@@ -441,11 +464,17 @@ DOMAIN,workos.imgix.net
 
 # OpenAI / Third-Party
 DOMAIN,api.statsig.com
+DOMAIN,browser-intake-datadoghq.com
 DOMAIN,js.stripe.com
+DOMAIN,o207216.ingest.sentry.io
+DOMAIN,o207216.ingest.us.sentry.io
+DOMAIN,o33249.ingest.sentry.io
+DOMAIN,o33249.ingest.us.sentry.io
 DOMAIN,openaiassets.blob.core.windows.net
 DOMAIN,openaicom-api-bdcpf8c6d2e9atf6.z01.azurefd.net
 DOMAIN,openaicomproductionae4b.blob.core.windows.net
 DOMAIN,production-openaicom-storage.azureedge.net
+DOMAIN,rum.browser-intake-datadoghq.com
 DOMAIN-SUFFIX,chatgpt.site
 DOMAIN-SUFFIX,host.livekit.cloud
 DOMAIN-SUFFIX,oaistatsig.com
@@ -460,6 +489,7 @@ DOMAIN-SUFFIX,turn.livekit.cloud
 DOMAIN-SUFFIX,openart.ai
 
 # OpenClaw / Core
+DOMAIN-SUFFIX,clawhub.ai
 DOMAIN-SUFFIX,openclaw.ai
 
 # OpenCode / Core
@@ -467,6 +497,9 @@ DOMAIN-SUFFIX,opencode.ai
 
 # OpenRouter / Core
 DOMAIN-SUFFIX,openrouter.ai
+
+# OpenSpec / Core
+DOMAIN-SUFFIX,openspec.dev
 
 # Otter.ai / Core
 DOMAIN-SUFFIX,otter.ai
@@ -573,3 +606,22 @@ DOMAIN-SUFFIX,youmind.site
 
 # Zed / Core
 DOMAIN-SUFFIX,zed.dev
+
+# Discovered (global) / AI services
+DOMAIN-SUFFIX,agentclientprotocol.com
+DOMAIN-SUFFIX,comfyci.org
+DOMAIN-SUFFIX,dreamgen.com
+DOMAIN-SUFFIX,magnific.com
+DOMAIN-SUFFIX,mozilla.ai
+DOMAIN-SUFFIX,notegpt.io
+DOMAIN-SUFFIX,novelai.net
+DOMAIN-SUFFIX,oystermercury.top
+DOMAIN-SUFFIX,plannotator.ai
+DOMAIN-SUFFIX,sider.ai
+DOMAIN-SUFFIX,spicywriter.com
+DOMAIN-SUFFIX,syntx.ai
+DOMAIN-SUFFIX,talkai.info
+DOMAIN-SUFFIX,tapnow.ai
+DOMAIN-SUFFIX,tripo3d.ai
+DOMAIN-SUFFIX,typesafe.ai
+DOMAIN-SUFFIX,undetectable.ai
