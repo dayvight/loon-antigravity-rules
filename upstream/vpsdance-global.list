@@ -337,6 +337,9 @@ DOMAIN-SUFFIX,genspark.ai
 
 # Google AI / Core
 DOMAIN,aisandbox-pa-webchannel.clients6.google.com
+DOMAIN,antigravity-cli-auto-updater-974169037036.us-central1.run.app
+DOMAIN,jetski-webchannel.googleapis.com
+DOMAIN,lh3.googleusercontent.com
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,ai.studio
 DOMAIN-SUFFIX,aistudio.google.com
@@ -353,6 +356,8 @@ DOMAIN-SUFFIX,notebooklm.google
 DOMAIN-SUFFIX,notebooklm.google.com
 PROCESS-NAME,Antigravity
 PROCESS-NAME,Antigravity.exe
+PROCESS-NAME,agy
+PROCESS-NAME,agy.exe
 PROCESS-NAME,antigravity
 
 # Google AI / Third-Party
@@ -394,6 +399,7 @@ DOMAIN-SUFFIX,flow.google.com
 DOMAIN-SUFFIX,g.ai
 DOMAIN-SUFFIX,gemini.gstatic.com
 DOMAIN-SUFFIX,gemma.ai
+DOMAIN-SUFFIX,google.ai
 DOMAIN-SUFFIX,jules.google
 DOMAIN-SUFFIX,jules.google.com
 DOMAIN-SUFFIX,labs.google
